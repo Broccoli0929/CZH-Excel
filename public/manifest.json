@@ -1,0 +1,22 @@
+{
+  "name": "图片识别转 Excel",
+  "short_name": "识别转Excel",
+  "description": "上传单据图片，自动识别品项名称、单位、实发数量并生成 Excel 表格",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#10b981",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
